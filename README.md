@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+https://count.getloli.com/@vinchii?theme=booru-lisu&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto
 <!--
 **vineethasindhu690-cloud/vineethasindhu690-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
